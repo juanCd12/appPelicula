@@ -1,1 +1,2 @@
 # appPelicula
+# peliculasFavoritas
